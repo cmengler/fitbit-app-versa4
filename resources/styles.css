@@ -1,12 +1,8 @@
-.background {
-  viewport-fill: fb-cyan;
-}
+.application-fill           { fill: device-orange; }
 
-#demotext {
-  fill: black;
-  font-size: 32;
-  font-family: System-Regular;
-  font-weight: bold;
-  text-anchor: middle;
-  text-length: 99;
-}
+#tumbler-left               { x: 24;   y: 120; width: 120; height: 100%; }
+#tumbler-right               { x: 158;  y: 120; width: 120; height: 100%; }
+#tumbler-left #value text   { x: 100%; text-anchor: end;}
+.tumbler-colon              { x: 141;  y: -16; width: 12; }
+
+.unit-box                   { x: 100%-60; width: 60;}
